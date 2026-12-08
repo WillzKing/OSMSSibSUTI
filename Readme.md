@@ -16,6 +16,7 @@ pip install numpy matplotlib scipy sounddevice pygame
 python first.py
 python second.py  # нужен voice.wav рядом
 python third.py
+```
 
 ab2 — Радиопокрытие и бюджеты каналов
 
