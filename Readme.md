@@ -1,5 +1,7 @@
 # ОСМС — Лабораторные работы (Вариант 19)
 
+![QR-код репозитория](qr.png)
+
 Краткое описание скриптов. PDF-методички не включены.
 
 ## lab1 — Сигналы, Фурье, дискретизация
@@ -16,6 +18,7 @@ pip install numpy matplotlib scipy sounddevice pygame
 python first.py
 python second.py  # нужен voice.wav рядом
 python third.py
+```
 
 ab2 — Радиопокрытие и бюджеты каналов
 
